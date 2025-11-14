@@ -1,0 +1,49 @@
+<svg width="200" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- 머리 -->
+  <circle cx="100" cy="80" r="45" fill="#fdbcb4"/>
+  
+  <!-- 머리카락 (긴 생머리) -->
+  <ellipse cx="100" cy="70" rx="55" ry="40" fill="#3d2817"/>
+  <path d="M 50 90 Q 45 120 55 150" fill="#3d2817"/>
+  <path d="M 150 90 Q 155 120 145 150" fill="#3d2817"/>
+  <ellipse cx="100" cy="150" rx="50" ry="20" fill="#3d2817"/>
+  
+  <!-- 앞머리 -->
+  <path d="M 65 65 Q 60 50 70 45 Q 75 65 75 70 Z" fill="#3d2817"/>
+  <path d="M 85 60 Q 88 45 95 50 Q 95 65 92 70 Z" fill="#3d2817"/>
+  <path d="M 105 60 Q 108 45 115 50 Q 112 65 108 70 Z" fill="#3d2817"/>
+  <path d="M 125 65 Q 128 50 120 45 Q 118 65 120 70 Z" fill="#3d2817"/>
+  
+  <!-- 눈 (보통) -->
+  <circle cx="85" cy="78" r="6" fill="#2c2c2c"/>
+  <circle cx="115" cy="78" r="6" fill="#2c2c2c"/>
+  <circle cx="87" cy="76" r="2" fill="white"/>
+  <circle cx="117" cy="76" r="2" fill="white"/>
+  
+  <!-- 속눈썹 -->
+  <path d="M 80 72 Q 85 70 90 72" stroke="#2c2c2c" stroke-width="1.5" fill="none"/>
+  <path d="M 110 72 Q 115 70 120 72" stroke="#2c2c2c" stroke-width="1.5" fill="none"/>
+  
+  <!-- 입 (보통 미소) -->
+  <path d="M 90 93 Q 100 98 110 93" stroke="#2c2c2c" stroke-width="2" fill="none"/>
+  
+  <!-- 몸통 (블라우스) -->
+  <rect x="60" y="125" width="80" height="100" rx="10" fill="#f8f9fa"/>
+  
+  <!-- 리본/스카프 -->
+  <polygon points="85,130 100,135 115,130 110,145 100,140 90,145" fill="#ff6b9d"/>
+  
+  <!-- 재킷 -->
+  <path d="M 55 125 L 55 200 L 75 200 L 75 125" fill="#2c3e50"/>
+  <path d="M 145 125 L 145 200 L 125 200 L 125 125" fill="#2c3e50"/>
+  
+  <!-- 팔 -->
+  <rect x="45" y="130" width="15" height="70" rx="7" fill="#fdbcb4"/>
+  <rect x="140" y="130" width="15" height="70" rx="7" fill="#fdbcb4"/>
+  
+  <!-- 노트북 -->
+  <rect x="140" y="160" width="25" height="18" rx="2" fill="#34495e"/>
+  <rect x="142" y="162" width="21" height="13" fill="#3498db" opacity="0.5"/>
+  
+  <text x="100" y="270" font-family="Arial" font-size="14" fill="#2c2c2c" text-anchor="middle" font-weight="bold">신입사원</text>
+</svg>

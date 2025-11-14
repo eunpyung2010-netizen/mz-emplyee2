@@ -1,0 +1,20 @@
+GameMain 씬이 너무 복잡해서 (500+ 라인 예상)
+간소화된 버전을 먼저 만들고, Godot 에디터에서 수정하는 것을 권장합니다.
+
+주요 UI 구성:
+1. 왼쪽 패널: 캐릭터 정보, 능력치, 관계도
+2. 중앙 패널: ToDo 리스트, 활동 선택
+3. 이벤트 팝업: 선택형 이벤트 표시
+
+핵심 노드 구조:
+- LeftPanel (VBoxContainer)
+  - AvatarContainer
+  - InfoContainer  
+  - StatsContainer
+  - RelationshipContainer
+- CenterPanel (VBoxContainer)
+  - TodoContainer
+  - ActivityContainer
+- EventPanel (Panel) - 기본적으로 숨김
+
+이 구조를 Godot 에디터에서 직접 만드는 것이 더 효율적입니다.

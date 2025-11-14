@@ -1,0 +1,500 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/GameMain.gd" id="1"]
+
+[node name="GameMain" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15, 0.18, 0.25, 1)
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="LeftPanel" type="Panel" parent="HBoxContainer"]
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="HBoxContainer/LeftPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/LeftPanel/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+
+[node name="Title" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "📊 상태"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="AvatarContainer" type="CenterContainer" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 120)
+layout_mode = 2
+
+[node name="CharacterAvatar" type="TextureRect" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/AvatarContainer"]
+custom_minimum_size = Vector2(100, 120)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="InfoContainer" type="VBoxContainer" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/InfoContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 15
+text = "김신입 (사원)"
+horizontal_alignment = 1
+
+[node name="DateLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/InfoContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.4, 0.8, 1, 1)
+text = "1년 1월 1주차"
+horizontal_alignment = 1
+
+[node name="TimeLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/InfoContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(1, 0.9, 0.3, 1)
+text = "⏰ 오전"
+horizontal_alignment = 1
+
+[node name="MoneyLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/InfoContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+text = "💰 1,000,000원"
+horizontal_alignment = 1
+
+[node name="EnergyLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/InfoContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(1, 1, 0.3, 1)
+text = "⚡ 에너지: 100%"
+horizontal_alignment = 1
+
+[node name="HSeparator2" type="HSeparator" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="StatsLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "능력치"
+
+[node name="StatsContainer" type="VBoxContainer" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="WorkLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "📊 업무능력"
+
+[node name="WorkBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+value = 30.0
+show_percentage = true
+
+[node name="SocialLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "💑 대인관계"
+
+[node name="SocialBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+value = 30.0
+show_percentage = true
+
+[node name="MentalLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "😊 정신건강"
+
+[node name="MentalBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+value = 70.0
+show_percentage = true
+
+[node name="ExpertiseLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "🎓 전문성"
+
+[node name="ExpertiseBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+value = 20.0
+show_percentage = true
+
+[node name="CreativityLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "💡 창의성"
+
+[node name="CreativityBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+value = 25.0
+show_percentage = true
+
+[node name="StressLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "😰 스트레스"
+
+[node name="StressBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+value = 30.0
+show_percentage = true
+
+[node name="ReputationLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "⭐ 평판"
+
+[node name="ReputationBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+value = 50.0
+show_percentage = true
+
+[node name="EnergyLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "⚡ 에너지"
+
+[node name="EnergyBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsContainer"]
+custom_minimum_size = Vector2(0, 18)
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+show_percentage = true
+
+[node name="HSeparator3" type="HSeparator" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="RelationshipLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "관계도"
+
+[node name="RelationshipContainer" type="VBoxContainer" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="BossLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/RelationshipContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "👔 부장"
+
+[node name="BossBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/RelationshipContainer"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+max_value = 100.0
+value = 50.0
+show_percentage = true
+
+[node name="SeniorLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/RelationshipContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "👨‍💼 선배"
+
+[node name="SeniorBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/RelationshipContainer"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+max_value = 100.0
+value = 50.0
+show_percentage = true
+
+[node name="ColleagueLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/RelationshipContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "🤝 동료"
+
+[node name="ColleagueBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/RelationshipContainer"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+max_value = 100.0
+value = 50.0
+show_percentage = true
+
+[node name="MentorLabel" type="Label" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/RelationshipContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 10
+text = "🎯 멘토"
+
+[node name="MentorBar" type="ProgressBar" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/RelationshipContainer"]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+max_value = 100.0
+value = 50.0
+show_percentage = true
+
+[node name="HSeparator4" type="HSeparator" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="MenuButton" type="Button" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "📋 메뉴"
+
+[node name="StatsButton" type="Button" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "📊 통계/업적"
+
+[node name="SettingsButton" type="Button" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "⚙️ 설정"
+
+[node name="WardrobeButton" type="Button" parent="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "👔 의상실"
+
+[node name="CenterPanel" type="Panel" parent="HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/CenterPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = 15.0
+offset_right = -15.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="HBoxContainer/CenterPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "📅 오늘의 활동"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="HBoxContainer/CenterPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="TopContainer" type="HBoxContainer" parent="HBoxContainer/CenterPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 220)
+layout_mode = 2
+
+[node name="TodoPanel" type="Panel" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/TodoPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TodoTitle" type="Label" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/TodoPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "📋 할 일"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/TodoPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="TodoScroll" type="ScrollContainer" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/TodoPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="TodoList" type="VBoxContainer" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/TodoPanel/VBoxContainer/TodoScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ResultPanel" type="Panel" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/ResultPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 10.0
+offset_top = 10.0
+offset_right = -10.0
+offset_bottom = -10.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ResultTitle" type="Label" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/ResultPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "📊 결과"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/ResultPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ResultScroll" type="ScrollContainer" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/ResultPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ActivityResult" type="RichTextLabel" parent="HBoxContainer/CenterPanel/VBoxContainer/TopContainer/ResultPanel/VBoxContainer/ResultScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_font_sizes/normal_font_size = 13
+bbcode_enabled = true
+text = "활동 결과가 표시됩니다."
+fit_content = true
+
+[node name="HSeparator2" type="HSeparator" parent="HBoxContainer/CenterPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ActivityTitle" type="Label" parent="HBoxContainer/CenterPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "🎯 월요일 오전 타임 - 활동 선택"
+
+[node name="ActivityDescription" type="RichTextLabel" parent="HBoxContainer/CenterPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_font_sizes/normal_font_size = 13
+bbcode_enabled = true
+text = "활동에 마우스를 올려보세요."
+fit_content = false
+scroll_active = false
+
+[node name="HSeparator3" type="HSeparator" parent="HBoxContainer/CenterPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ActivityGrid" type="GridContainer" parent="HBoxContainer/CenterPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+columns = 3
+
+[node name="EventPanel" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -300.0
+offset_right = 400.0
+offset_bottom = 300.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="EventPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15, 0.15, 0.2, 0.95)
+
+[node name="EventContainer" type="VBoxContainer" parent="EventPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EventTitle" type="Label" parent="EventPanel/EventContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "이벤트 제목"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="EventPanel/EventContainer"]
+layout_mode = 2
+
+[node name="EventDescription" type="RichTextLabel" parent="EventPanel/EventContainer"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+bbcode_enabled = true
+text = "이벤트 설명"
+fit_content = true
+
+[node name="HSeparator2" type="HSeparator" parent="EventPanel/EventContainer"]
+layout_mode = 2
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="EventPanel/EventContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HSeparator3" type="HSeparator" parent="EventPanel/EventContainer"]
+layout_mode = 2
+
+[node name="FeedbackLabel" type="RichTextLabel" parent="EventPanel/EventContainer"]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+bbcode_enabled = true
+text = "피드백"
+fit_content = true
+
+[connection signal="pressed" from="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/MenuButton" to="." method="_on_menu_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/StatsButton" to="." method="_on_stats_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="HBoxContainer/LeftPanel/ScrollContainer/VBoxContainer/WardrobeButton" to="." method="_on_wardrobe_button_pressed"]

@@ -1,0 +1,227 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/WeekSimulation.gd" id="1"]
+
+[node name="WeekSimulation" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15, 0.18, 0.25, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="DateLabel" type="Label" parent="VBoxContainer/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
+text = "📅 월요일 오전"
+
+[node name="SpeedContainer" type="HBoxContainer" parent="VBoxContainer/TopBar"]
+layout_mode = 2
+
+[node name="FastForwardButton" type="Button" parent="VBoxContainer/TopBar/SpeedContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "⏩ 빠르게"
+
+[node name="PauseButton" type="Button" parent="VBoxContainer/TopBar/SpeedContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "⏸️ 일시정지"
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer"]
+layout_mode = 2
+
+[node name="MainContent" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="LeftPanel" type="Panel" parent="VBoxContainer/MainContent"]
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/MainContent/LeftPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = 15.0
+offset_right = -15.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ProgressTitle" type="Label" parent="VBoxContainer/MainContent/LeftPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "📋 이번 주 진행 상황"
+
+[node name="TodoProgress" type="VBoxContainer" parent="VBoxContainer/MainContent/LeftPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HSeparator" type="HSeparator" parent="VBoxContainer/MainContent/LeftPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="StatsTitle" type="Label" parent="VBoxContainer/MainContent/LeftPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "📊 현재 상태"
+
+[node name="EnergyLabel" type="Label" parent="VBoxContainer/MainContent/LeftPanel/VBoxContainer"]
+layout_mode = 2
+text = "⚡ 에너지: 100%"
+
+[node name="EnergyBar" type="ProgressBar" parent="VBoxContainer/MainContent/LeftPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 20)
+layout_mode = 2
+max_value = 100.0
+value = 100.0
+show_percentage = false
+
+[node name="MoodLabel" type="Label" parent="VBoxContainer/MainContent/LeftPanel/VBoxContainer"]
+layout_mode = 2
+text = "😊 컨디션: 좋음"
+
+[node name="CenterPanel" type="CenterContainer" parent="VBoxContainer/MainContent"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CharacterContainer" type="VBoxContainer" parent="VBoxContainer/MainContent/CenterPanel"]
+layout_mode = 2
+
+[node name="CharacterSprite" type="TextureRect" parent="VBoxContainer/MainContent/CenterPanel/CharacterContainer"]
+custom_minimum_size = Vector2(200, 250)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AnimationLabel" type="Label" parent="VBoxContainer/MainContent/CenterPanel/CharacterContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+text = "💼 일하는 중..."
+horizontal_alignment = 1
+
+[node name="StatusMessage" type="Label" parent="VBoxContainer/MainContent/CenterPanel/CharacterContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+theme_override_colors/font_color = Color(0.7, 0.7, 0.7, 1)
+text = "프로젝트 기획안 작성 중..."
+horizontal_alignment = 1
+
+[node name="RightPanel" type="Panel" parent="VBoxContainer/MainContent"]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/MainContent/RightPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 15.0
+offset_top = 15.0
+offset_right = -15.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EventLogTitle" type="Label" parent="VBoxContainer/MainContent/RightPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "📰 이번 주 이벤트"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer/MainContent/RightPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="EventLog" type="RichTextLabel" parent="VBoxContainer/MainContent/RightPanel/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+bbcode_enabled = true
+text = "업무를 시작합니다..."
+scroll_following = true
+
+[node name="SimulationTimer" type="Timer" parent="."]
+wait_time = 0.5
+autostart = true
+
+[node name="EventPanel" type="Panel" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -400.0
+offset_top = -250.0
+offset_right = 400.0
+offset_bottom = 250.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="EventPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="EventTitle" type="Label" parent="EventPanel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "⚡ 긴급 상황!"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="EventPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="EventDescription" type="RichTextLabel" parent="EventPanel/VBoxContainer"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+bbcode_enabled = true
+text = "이벤트 설명"
+fit_content = true
+
+[node name="HSeparator2" type="HSeparator" parent="EventPanel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ChoicesContainer" type="VBoxContainer" parent="EventPanel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[connection signal="pressed" from="VBoxContainer/TopBar/SpeedContainer/FastForwardButton" to="." method="_on_fast_forward_pressed"]
+[connection signal="pressed" from="VBoxContainer/TopBar/SpeedContainer/PauseButton" to="." method="_on_pause_pressed"]
+[connection signal="timeout" from="SimulationTimer" to="." method="_on_simulation_timer_timeout"]

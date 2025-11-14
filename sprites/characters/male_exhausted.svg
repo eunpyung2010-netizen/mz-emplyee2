@@ -1,0 +1,50 @@
+<svg width="200" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- 머리 -->
+  <circle cx="100" cy="80" r="45" fill="#f5d0c8"/>
+  
+  <!-- 머리카락 (완전 헝클어짐) -->
+  <ellipse cx="100" cy="60" rx="50" ry="35" fill="#2c2c2c"/>
+  <path d="M 65 75 Q 60 55 70 45 L 70 75 Z" fill="#2c2c2c"/>
+  <path d="M 135 75 Q 140 55 130 45 L 130 75 Z" fill="#2c2c2c"/>
+  <path d="M 85 50 Q 90 40 95 50" fill="#2c2c2c"/>
+  <path d="M 105 50 Q 110 40 115 50" fill="#2c2c2c"/>
+  
+  <!-- 눈 (X X) -->
+  <line x1="78" y1="77" x2="88" y2="83" stroke="#2c2c2c" stroke-width="3"/>
+  <line x1="88" y1="77" x2="78" y2="83" stroke="#2c2c2c" stroke-width="3"/>
+  <line x1="112" y1="77" x2="122" y2="83" stroke="#2c2c2c" stroke-width="3"/>
+  <line x1="122" y1="77" x2="112" y2="83" stroke="#2c2c2c" stroke-width="3"/>
+  
+  <!-- 다크서클 (심함) -->
+  <ellipse cx="83" cy="88" rx="10" ry="5" fill="#666" opacity="0.6"/>
+  <ellipse cx="117" cy="88" rx="10" ry="5" fill="#666" opacity="0.6"/>
+  
+  <!-- 입 (지침) -->
+  <ellipse cx="100" cy="100" rx="8" ry="12" fill="#2c2c2c" opacity="0.3"/>
+  
+  <!-- 땀방울 여러개 -->
+  <ellipse cx="70" cy="90" rx="3" ry="5" fill="#6db8ff" opacity="0.7"/>
+  <ellipse cx="75" cy="100" rx="3" ry="5" fill="#6db8ff" opacity="0.7"/>
+  <ellipse cx="125" cy="95" rx="3" ry="5" fill="#6db8ff" opacity="0.7"/>
+  
+  <!-- 몸통 (완전 흐트러짐) -->
+  <rect x="60" y="125" width="80" height="100" rx="10" fill="#34495e"/>
+  
+  <!-- 셔츠 (구겨짐) -->
+  <rect x="70" y="125" width="60" height="80" fill="#d0d0d0"/>
+  <line x1="100" y1="125" x2="98" y2="205" stroke="#3498db" stroke-width="2"/>
+  
+  <!-- 넥타이 (완전 풀림) -->
+  <polygon points="95,140 93,155 97,180 99,155" fill="#c0392b" transform="rotate(35 96 160)"/>
+  
+  <!-- 팔 (완전 축 늘어짐) -->
+  <rect x="45" y="150" width="15" height="70" rx="7" fill="#f5d0c8"/>
+  <rect x="140" y="150" width="15" height="70" rx="7" fill="#f5d0c8"/>
+  
+  <!-- 연기 (과로) -->
+  <circle cx="85" cy="60" r="4" fill="#aaa" opacity="0.5"/>
+  <circle cx="90" cy="55" r="5" fill="#aaa" opacity="0.4"/>
+  <circle cx="95" cy="52" r="4" fill="#aaa" opacity="0.3"/>
+  
+  <text x="100" y="270" font-family="Arial" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">신입사원 (번아웃)</text>
+</svg>

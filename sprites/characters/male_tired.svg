@@ -1,0 +1,45 @@
+<svg width="200" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- 머리 -->
+  <circle cx="100" cy="80" r="45" fill="#fdbcb4"/>
+  
+  <!-- 머리카락 (헝클어짐) -->
+  <ellipse cx="100" cy="60" rx="50" ry="35" fill="#2c2c2c"/>
+  <path d="M 70 70 Q 65 55 75 50 L 75 75 Z" fill="#2c2c2c"/>
+  <path d="M 130 70 Q 135 55 125 50 L 125 75 Z" fill="#2c2c2c"/>
+  <path d="M 90 55 Q 95 45 100 55" fill="#2c2c2c"/>
+  
+  <!-- 눈 (지침) -->
+  <line x1="80" y1="80" x2="90" y2="80" stroke="#2c2c2c" stroke-width="2"/>
+  <line x1="110" y1="80" x2="120" y2="80" stroke="#2c2c2c" stroke-width="2"/>
+  
+  <!-- 다크서클 -->
+  <ellipse cx="85" cy="85" rx="8" ry="4" fill="#999" opacity="0.4"/>
+  <ellipse cx="115" cy="85" rx="8" ry="4" fill="#999" opacity="0.4"/>
+  
+  <!-- 입 (피곤) -->
+  <path d="M 90 100 Q 100 97 110 100" stroke="#2c2c2c" stroke-width="2" fill="none"/>
+  
+  <!-- 땀방울 -->
+  <ellipse cx="75" cy="95" rx="3" ry="5" fill="#6db8ff" opacity="0.7"/>
+  
+  <!-- 몸통 (흐트러진 정장) -->
+  <rect x="60" y="125" width="80" height="100" rx="10" fill="#34495e"/>
+  
+  <!-- 셔츠 -->
+  <rect x="70" y="125" width="60" height="80" fill="#e8e8e8"/>
+  <line x1="100" y1="125" x2="100" y2="205" stroke="#3498db" stroke-width="2"/>
+  
+  <!-- 넥타이 (풀린) -->
+  <polygon points="100,130 96,145 100,175 104,145" fill="#c0392b" transform="rotate(15 100 150)"/>
+  
+  <!-- 팔 (축 늘어짐) -->
+  <rect x="45" y="140" width="15" height="70" rx="7" fill="#fdbcb4"/>
+  <rect x="140" y="140" width="15" height="70" rx="7" fill="#fdbcb4"/>
+  
+  <!-- 커피 -->
+  <rect x="145" y="170" width="18" height="25" rx="2" fill="#8b4513"/>
+  <ellipse cx="154" cy="170" rx="9" ry="3" fill="#6f3609"/>
+  <path d="M 148 175 Q 154 178 160 175" stroke="#d4a574" stroke-width="1" fill="none"/>
+  
+  <text x="100" y="270" font-family="Arial" font-size="14" fill="#e74c3c" text-anchor="middle" font-weight="bold">신입사원 (피곤)</text>
+</svg>

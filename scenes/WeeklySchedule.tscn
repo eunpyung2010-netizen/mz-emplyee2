@@ -1,0 +1,125 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/WeeklySchedule.gd" id="1"]
+
+[node name="WeeklySchedule" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.15, 0.18, 0.25, 1)
+
+[node name="Panel" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -500.0
+offset_top = -350.0
+offset_right = 500.0
+offset_bottom = 350.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = 20.0
+offset_right = -20.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Title" type="Label" parent="Panel/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "📅 주간 계획 수립"
+horizontal_alignment = 1
+
+[node name="HSeparator" type="HSeparator" parent="Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="Panel/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ContentContainer" type="VBoxContainer" parent="Panel/VBoxContainer/ScrollContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TodoSection" type="VBoxContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer"]
+layout_mode = 2
+
+[node name="TodoTitle" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer/TodoSection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "📋 이번 주 할 일"
+
+[node name="TodoList" type="VBoxContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer/TodoSection"]
+layout_mode = 2
+
+[node name="HSeparator2" type="HSeparator" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer"]
+layout_mode = 2
+
+[node name="EnergyCheck" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 16
+theme_override_colors/font_color = Color(0.3, 1, 0.3, 1)
+text = "✅ 에너지 배분 확인: 100%"
+horizontal_alignment = 1
+
+[node name="HSeparator3" type="HSeparator" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer"]
+layout_mode = 2
+
+[node name="ActivitiesSection" type="VBoxContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer"]
+layout_mode = 2
+
+[node name="ActivitiesTitle" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer/ActivitiesSection"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "🎯 주간 활동 설정"
+
+[node name="LunchLabel" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer/ActivitiesSection"]
+layout_mode = 2
+text = "점심시간 활동:"
+
+[node name="LunchOptions" type="HBoxContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer/ActivitiesSection"]
+layout_mode = 2
+
+[node name="EveningLabel" type="Label" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer/ActivitiesSection"]
+layout_mode = 2
+text = "퇴근 후 활동 (주 2회):"
+
+[node name="EveningOptions" type="HBoxContainer" parent="Panel/VBoxContainer/ScrollContainer/ContentContainer/ActivitiesSection"]
+layout_mode = 2
+
+[node name="HSeparator4" type="HSeparator" parent="Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="ButtonContainer" type="HBoxContainer" parent="Panel/VBoxContainer"]
+layout_mode = 2
+
+[node name="StartWeekButton" type="Button" parent="Panel/VBoxContainer/ButtonContainer"]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 24
+text = "▶️ 한 주 시작하기"
+
+[connection signal="pressed" from="Panel/VBoxContainer/ButtonContainer/StartWeekButton" to="." method="_on_start_week_pressed"]

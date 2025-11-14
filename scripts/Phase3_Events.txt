@@ -1,0 +1,57 @@
+# Phase 3 추가 이벤트 데이터
+# 기존 EventManager.gd의 event_database에 추가할 내용
+
+# 이벤트 1: 건강 문제
+"health_issue": {
+	"title": "몸이 안 좋아요",
+	"description": "목요일 오후, 두통이 심해지고 몸이 좋지 않습니다.\n\n(에너지: 45%, 스트레스: 70)\n\n계속 일하기엔 힘들지만, 중요한 업무가 남아있습니다...",
+	"character": "self",
+	"choices": [
+		{
+			"text": "🏥 조퇴하고 쉬기",
+			"effects": {
+				"stats": {"mental_health": 20, "stress": -20, "work_skill": -5},
+				"relationships": {"boss": -10}
+			},
+			"feedback": "박부장: \"아파? 그럼 어쩔 수 없지. 푹 쉬고 내일 나와.\"\n\n집에 가서 푹 쉬었습니다.\n건강이 회복되었지만, 업무는 밀렸습니다.\n\n💡 교훈: 건강이 가장 중요합니다. 무리하지 마세요."
+		},
+		{
+			"text": "💊 약 먹고 버티기",
+			"effects": {
+				"stats": {"mental_health": -10, "stress": 10, "work_skill": 3}
+			},
+			"feedback": "약을 먹고 겨우 하루를 버텼습니다.\n업무는 완료했지만, 몸 상태가 더 나빠진 것 같습니다.\n\n💡 교훈: 단기적으로는 해결됐지만, 장기적으로는 좋지 않습니다."
+		}
+	]
+},
+
+# 이벤트 2: 프로젝트 갈등
+"project_conflict": {
+	"title": "프로젝트 방향성 갈등",
+	"description": "화요일 회의 중, 프로젝트 방향에 대한 의견 충돌이 발생했습니다.\n\n박부장: \"기존 방식대로 가는 게 안전해.\"\n최대리: \"하지만 새로운 방식이 더 효율적입니다!\"\n\n(당신도 최대리 의견이 맞다고 생각하지만, 부장님 눈치가 보입니다...)",
+	"character": "team",
+	"choices": [
+		{
+			"text": "\"저는 최대리님 의견에 동의합니다\" (최대리 지지)",
+			"effects": {
+				"stats": {"reputation": 5, "creativity": 8},
+				"relationships": {"boss": -15, "senior": 10},
+				"success_rate": 0.6
+			},
+			"feedback_success": "박부장: \"...음, 그래. 한번 새로운 방식도 시도해보자.\"\n\n부장님이 마지못해 동의했습니다.\n프로젝트가 개선되었고, 동료들이 당신의 용기를 높이 샀습니다.\n\n💡 교훈: 때로는 옳은 의견을 위해 용기가 필요합니다.",
+			"feedback_fail": "박부장: \"신입이 뭘 안다고 끼어들어? 회의는 끝!\"\n\n분위기가 싸늘해졌습니다.\n최대리가 미안해하며 당신을 위로합니다.",
+			"effects_fail": {
+				"stats": {"reputation": -10, "stress": 20},
+				"relationships": {"boss": -20, "senior": 5}
+			}
+		},
+		{
+			"text": "\"두 방식을 절충해보면 어떨까요?\" (중재안 제시)",
+			"effects": {
+				"stats": {"reputation": 10, "creativity": 5, "work_skill": 5},
+				"relationships": {"boss": 5, "senior": 8}
+			},
+			"feedback": "박부장: \"오, 좋은 생각이네. 그렇게 해보자.\"\n최대리: \"역시 신입이 센스 있네요!\"\n\n양측의 장점을 살린 절충안이 채택되었습니다.\n모두가 만족하는 해결책을 제시한 당신의 평가가 올랐습니다!\n\n💡 교훈: Win-Win 솔루션을 찾는 능력은 매우 중요합니다."
+		}
+	]
+}

@@ -1,0 +1,59 @@
+<svg width="200" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- 머리 -->
+  <circle cx="100" cy="80" r="45" fill="#f5d0c8"/>
+  
+  <!-- 머리카락 (완전 흐트러짐) -->
+  <ellipse cx="100" cy="70" rx="58" ry="42" fill="#3d2817"/>
+  <path d="M 48 90 Q 38 125 52 155" fill="#3d2817"/>
+  <path d="M 152 90 Q 162 125 148 155" fill="#3d2817"/>
+  <ellipse cx="100" cy="155" rx="52" ry="22" fill="#3d2817"/>
+  
+  <!-- 앞머리 (완전 헝클어짐) -->
+  <path d="M 60 70 Q 52 52 65 42 Q 72 68 72 75 Z" fill="#3d2817"/>
+  <path d="M 80 65 Q 82 42 90 55 Q 92 68 88 75 Z" fill="#3d2817"/>
+  <path d="M 108 62 Q 115 45 122 58 Q 115 70 110 75 Z" fill="#3d2817"/>
+  <path d="M 130 68 Q 135 48 125 40 Q 120 68 122 75 Z" fill="#3d2817"/>
+  
+  <!-- 눈 (X X) -->
+  <line x1="78" y1="75" x2="88" y2="81" stroke="#2c2c2c" stroke-width="3"/>
+  <line x1="88" y1="75" x2="78" y2="81" stroke="#2c2c2c" stroke-width="3"/>
+  <line x1="112" y1="75" x2="122" y2="81" stroke="#2c2c2c" stroke-width="3"/>
+  <line x1="122" y1="75" x2="112" y2="81" stroke="#2c2c2c" stroke-width="3"/>
+  
+  <!-- 다크서클 (심함) -->
+  <ellipse cx="83" cy="86" rx="11" ry="5" fill="#666" opacity="0.7"/>
+  <ellipse cx="117" cy="86" rx="11" ry="5" fill="#666" opacity="0.7"/>
+  
+  <!-- 입 (완전 지침) -->
+  <ellipse cx="100" cy="98" rx="9" ry="13" fill="#2c2c2c" opacity="0.4"/>
+  
+  <!-- 땀방울 여러개 -->
+  <ellipse cx="68" cy="88" rx="3" ry="5" fill="#6db8ff" opacity="0.7"/>
+  <ellipse cx="73" cy="98" rx="3" ry="5" fill="#6db8ff" opacity="0.7"/>
+  <ellipse cx="127" cy="93" rx="3" ry="5" fill="#6db8ff" opacity="0.7"/>
+  <ellipse cx="132" cy="100" rx="3" ry="5" fill="#6db8ff" opacity="0.7"/>
+  
+  <!-- 몸통 -->
+  <rect x="60" y="125" width="80" height="100" rx="10" fill="#e8e8e8"/>
+  
+  <!-- 리본 (완전 풀림) -->
+  <polygon points="85,145 95,148 105,145 102,155 95,152 88,155" fill="#c97482" opacity="0.7"/>
+  
+  <!-- 재킷 (흐트러짐) -->
+  <path d="M 52 125 L 52 200 L 72 200 L 72 125" fill="#455a64"/>
+  <path d="M 148 125 L 148 200 L 128 200 L 128 125" fill="#455a64"/>
+  
+  <!-- 팔 (축 늘어짐) -->
+  <rect x="43" y="155" width="15" height="70" rx="7" fill="#f5d0c8"/>
+  <rect x="142" y="155" width="15" height="70" rx="7" fill="#f5d0c8"/>
+  
+  <!-- 서류 떨어짐 -->
+  <rect x="35" y="195" width="18" height="24" rx="2" fill="white" stroke="#999" stroke-width="1" transform="rotate(-15 44 207)"/>
+  
+  <!-- 연기 -->
+  <circle cx="82" cy="58" r="4" fill="#aaa" opacity="0.5"/>
+  <circle cx="88" cy="53" r="5" fill="#aaa" opacity="0.4"/>
+  <circle cx="94" cy="50" r="4" fill="#aaa" opacity="0.3"/>
+  
+  <text x="100" y="270" font-family="Arial" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="bold">신입사원 (번아웃)</text>
+</svg>

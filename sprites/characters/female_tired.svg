@@ -1,0 +1,50 @@
+<svg width="200" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- 머리 -->
+  <circle cx="100" cy="80" r="45" fill="#fdbcb4"/>
+  
+  <!-- 머리카락 (약간 흐트러짐) -->
+  <ellipse cx="100" cy="70" rx="55" ry="40" fill="#3d2817"/>
+  <path d="M 50 90 Q 42 120 55 150" fill="#3d2817"/>
+  <path d="M 150 90 Q 158 120 145 150" fill="#3d2817"/>
+  <ellipse cx="100" cy="150" rx="50" ry="20" fill="#3d2817"/>
+  
+  <!-- 앞머리 (흐트러짐) -->
+  <path d="M 65 68 Q 58 50 68 45 Q 75 65 75 72 Z" fill="#3d2817"/>
+  <path d="M 85 62 Q 86 45 93 52 Q 95 65 92 72 Z" fill="#3d2817"/>
+  <path d="M 110 58 Q 112 48 118 55 Q 112 65 108 72 Z" fill="#3d2817"/>
+  
+  <!-- 눈 (반쯤 감음) -->
+  <line x1="80" y1="78" x2="90" y2="78" stroke="#2c2c2c" stroke-width="2"/>
+  <line x1="110" y1="78" x2="120" y2="78" stroke="#2c2c2c" stroke-width="2"/>
+  
+  <!-- 다크서클 -->
+  <ellipse cx="85" cy="83" rx="9" ry="4" fill="#999" opacity="0.5"/>
+  <ellipse cx="115" cy="83" rx="9" ry="4" fill="#999" opacity="0.5"/>
+  
+  <!-- 입 (피곤) -->
+  <path d="M 90 98 Q 100 95 110 98" stroke="#2c2c2c" stroke-width="2" fill="none"/>
+  
+  <!-- 땀 -->
+  <ellipse cx="73" cy="93" rx="3" ry="5" fill="#6db8ff" opacity="0.7"/>
+  
+  <!-- 몸통 -->
+  <rect x="60" y="125" width="80" height="100" rx="10" fill="#f5f5f5"/>
+  
+  <!-- 리본 (풀림) -->
+  <polygon points="88,135 100,138 112,135 108,145 100,143 92,145" fill="#e78295"/>
+  
+  <!-- 재킷 -->
+  <path d="M 55 125 L 55 200 L 75 200 L 75 125" fill="#546e7a"/>
+  <path d="M 145 125 L 145 200 L 125 200 L 125 125" fill="#546e7a"/>
+  
+  <!-- 팔 -->
+  <rect x="45" y="140" width="15" height="70" rx="7" fill="#fdbcb4"/>
+  <rect x="140" y="140" width="15" height="70" rx="7" fill="#fdbcb4"/>
+  
+  <!-- 커피 -->
+  <rect x="142" y="165" width="20" height="28" rx="2" fill="#8b4513"/>
+  <ellipse cx="152" cy="165" rx="10" ry="3" fill="#6f3609"/>
+  <text x="152" y="180" font-size="16" text-anchor="middle">☕</text>
+  
+  <text x="100" y="270" font-family="Arial" font-size="14" fill="#e74c3c" text-anchor="middle" font-weight="bold">신입사원 (피곤)</text>
+</svg>
