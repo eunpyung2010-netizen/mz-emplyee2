@@ -34,7 +34,7 @@ func _on_female_button_toggled(button_pressed):
 
 func update_preview():
 	# 프리뷰 이미지 업데이트
-	var texture_path = "res://sprites/characters/%s_normal.svg" % selected_gender
+	var texture_path = "res://sprites/characters/%s_normal.png" % selected_gender
 	if ResourceLoader.exists(texture_path):
 		preview_image.texture = load(texture_path)
 

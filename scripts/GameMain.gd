@@ -455,7 +455,7 @@ func update_relationships():
 func update_character_avatar():
 	var mood = GameData.get_character_mood()
 	var gender = GameData.employee_gender
-	var texture_path = "res://sprites/characters/%s_%s.svg" % [gender, mood]
+	var texture_path = "res://sprites/characters/%s_%s.png" % [gender, mood]
 	
 	if ResourceLoader.exists(texture_path):
 		character_avatar.texture = load(texture_path)
